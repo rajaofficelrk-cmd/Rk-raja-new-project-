@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "payment_rails": 25,
+    "contradictory_terms": 25,
+    "promo_keywords": 25,
+    "trailing_code_marker": 5,
+    "mixed_script_evasion": 30
+  },
+  "thresholds": {
+    "suspicious": 30,
+    "high_risk": 60
+  },
+  "patterns": {
+    "payment_rails": "\\b(gcash|maya|taka|bdt|php|upi|crypto|usdt)\\b",
+    "contradictory_terms": "(no\\s*advance|pay\\s*first|deposit|booking|prepayment)",
+    "promo_keywords": "(vcs|video\\s*call|selfcumshow|gf\\s*experience|promo|sample)",
+    "trailing_code_marker": "\\bcode\\s*$"
+  }
+}
